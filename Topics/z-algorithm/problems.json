@@ -5,7 +5,7 @@
     "name": "Z Algorithm",
     "tagId": "86036"
   },
-  "updatedAt": "2027-01-01T06:58:15.776Z",
+  "updatedAt": "2027-01-01T07:00:13.530Z",
   "problems": [
     {
       "frontendId": "28",
@@ -23,7 +23,7 @@
           "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.java",
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java",
           "sha": "781ab9bcddeee9b5cc938d53dbdc9b010ff81e0e",
-          "lastSyncedAt": "2027-01-01T06:58:15.776Z"
+          "lastSyncedAt": "2027-01-01T07:00:13.530Z"
         }
       ]
     }
