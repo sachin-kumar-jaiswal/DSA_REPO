@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2027-01-01T06:59:40.749Z",
+  "updatedAt": "2027-01-01T07:01:20.816Z",
   "problems": [
     {
       "frontendId": "354",
@@ -24,6 +24,26 @@
           "path": "0354-russian-doll-envelopes/0354-russian-doll-envelopes.java",
           "sha": "f388ed9eb893f0bb18b8ad0deb77abdaf6147600",
           "lastSyncedAt": "2027-01-01T06:59:40.749Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "3842-toggle-light-bulbs/",
+      "readmePath": "3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3842-toggle-light-bulbs.cpp",
+          "path": "3842-toggle-light-bulbs/3842-toggle-light-bulbs.cpp",
+          "sha": "e3730a385621751120ee010e47dffed668458d35",
+          "lastSyncedAt": "2027-01-01T07:01:20.816Z"
         }
       ]
     }
