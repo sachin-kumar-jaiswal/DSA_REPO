@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T07:02:21.438Z",
+  "updatedAt": "2027-01-01T07:02:31.497Z",
   "problems": [
     {
       "frontendId": "15",
@@ -44,6 +44,26 @@
           "path": "0016-3sum-closest/0016-3sum-closest.java",
           "sha": "85eca3af3127046f01e587ed1b13b8fba7e9a8d0",
           "lastSyncedAt": "2027-01-01T07:01:59.147Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "26",
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "problemName": "0026-remove-duplicates-from-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+      "folderPath": "0026-remove-duplicates-from-sorted-array/",
+      "readmePath": "0026-remove-duplicates-from-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0026-remove-duplicates-from-sorted-array.java",
+          "path": "0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java",
+          "sha": "9183e6d12c6069079aab6ad8275f6f8e3bb4bb31",
+          "lastSyncedAt": "2027-01-01T07:02:31.497Z"
         }
       ]
     },
