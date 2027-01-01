@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-01T07:03:21.507Z",
+  "updatedAt": "2027-01-01T07:03:44.239Z",
   "problems": [
     {
       "frontendId": "8",
@@ -124,6 +124,26 @@
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java",
           "sha": "781ab9bcddeee9b5cc938d53dbdc9b010ff81e0e",
           "lastSyncedAt": "2027-01-01T07:00:13.530Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "415",
+      "title": "Add Strings",
+      "slug": "add-strings",
+      "problemName": "0415-add-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-strings/",
+      "folderPath": "0415-add-strings/",
+      "readmePath": "0415-add-strings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0415-add-strings.java",
+          "path": "0415-add-strings/0415-add-strings.java",
+          "sha": "da02d32e3029fb05a87a0327805184ea2d95406f",
+          "lastSyncedAt": "2027-01-01T07:03:44.239Z"
         }
       ]
     },
