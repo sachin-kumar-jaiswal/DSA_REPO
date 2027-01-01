@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 32 | 21 | 10 | 1 |
+| 33 | 22 | 10 | 1 |
 
 ## Activity
 
@@ -27,35 +27,37 @@
 | 2026-12-29 | 2 |
 | 2026-12-30 | 2 |
 | 2026-12-31 | 2 |
-| 2027-01-01 | 4 |
+| 2027-01-01 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 15 | 47% |
-| String | 10 | 31% |
-| Two Pointers | 8 | 25% |
-| Math | 7 | 22% |
-| Binary Search | 5 | 16% |
-| Hash Table | 5 | 16% |
-| Sorting | 5 | 16% |
-| Sliding Window | 4 | 13% |
+| Array | 16 | 48% |
+| String | 10 | 30% |
+| Two Pointers | 8 | 24% |
+| Math | 7 | 21% |
+| Binary Search | 5 | 15% |
+| Hash Table | 5 | 15% |
+| Sorting | 5 | 15% |
+| Sliding Window | 4 | 12% |
+| Binary Tree | 3 | 9% |
 | Linked List | 3 | 9% |
-| Simulation | 3 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 15 |
+| [Array](Topics/array/) | 16 |
 | [Binary Search](Topics/binary-search/) | 5 |
-| [Binary Tree](Topics/binary-tree/) | 2 |
+| [Binary Search Tree](Topics/binary-search-tree/) | 1 |
+| [Binary Tree](Topics/binary-tree/) | 3 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 1 |
 | [Counting](Topics/counting/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
@@ -75,7 +77,7 @@
 | [Stack](Topics/stack/) | 3 |
 | [String](Topics/string/) | 10 |
 | [String Matching](Topics/string-matching/) | 1 |
-| [Tree](Topics/tree/) | 2 |
+| [Tree](Topics/tree/) | 3 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 8 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
