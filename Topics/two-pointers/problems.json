@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2027-01-01T06:58:15.776Z",
+  "updatedAt": "2027-01-01T06:59:35.553Z",
   "problems": [
     {
       "frontendId": "19",
@@ -23,7 +23,7 @@
           "filename": "0019-remove-nth-node-from-end-of-list.java",
           "path": "0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
           "sha": "2b83a06751fbebbdd632295914e5663e9a07fd15",
-          "lastSyncedAt": "2027-01-01T06:57:35.299Z"
+          "lastSyncedAt": "2027-01-01T06:59:35.553Z"
         }
       ]
     },
