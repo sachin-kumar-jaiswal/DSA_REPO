@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T07:01:20.816Z",
+  "updatedAt": "2027-01-01T07:01:43.821Z",
   "problems": [
+    {
+      "frontendId": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "problemName": "0088-merge-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+      "folderPath": "0088-merge-sorted-array/",
+      "readmePath": "0088-merge-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0088-merge-sorted-array.java",
+          "path": "0088-merge-sorted-array/0088-merge-sorted-array.java",
+          "sha": "1743d1f28ede07ce325a1655640c950a8a66ac57",
+          "lastSyncedAt": "2027-01-01T07:01:43.821Z"
+        }
+      ]
+    },
     {
       "frontendId": "354",
       "title": "Russian Doll Envelopes",
