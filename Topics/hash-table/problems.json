@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2027-01-01T07:01:20.816Z",
+  "updatedAt": "2027-01-01T07:01:35.070Z",
   "problems": [
     {
       "frontendId": "12",
@@ -24,6 +24,26 @@
           "path": "0012-integer-to-roman/0012-integer-to-roman.java",
           "sha": "8fb1058ef06b6c7d623c885f05c06ddf280fcde1",
           "lastSyncedAt": "2027-01-01T07:00:06.953Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "13",
+      "title": "Roman to Integer",
+      "slug": "roman-to-integer",
+      "problemName": "0013-roman-to-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/roman-to-integer/",
+      "folderPath": "0013-roman-to-integer/",
+      "readmePath": "0013-roman-to-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0013-roman-to-integer.java",
+          "path": "0013-roman-to-integer/0013-roman-to-integer.java",
+          "sha": "6877e7e1260d5420e3f460941718402c4d9d7d26",
+          "lastSyncedAt": "2027-01-01T07:01:35.070Z"
         }
       ]
     },
