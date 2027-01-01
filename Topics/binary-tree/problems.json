@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2027-01-01T07:00:28.832Z",
+  "updatedAt": "2027-01-01T07:00:38.433Z",
   "problems": [
     {
       "frontendId": "94",
@@ -23,7 +23,7 @@
           "filename": "0094-binary-tree-inorder-traversal.java",
           "path": "0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.java",
           "sha": "92b65315077da0f6f3118025fc2241f3d35a22b4",
-          "lastSyncedAt": "2027-01-01T06:58:55.927Z"
+          "lastSyncedAt": "2027-01-01T07:00:38.433Z"
         }
       ]
     },
