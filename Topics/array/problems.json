@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T07:01:52.650Z",
+  "updatedAt": "2027-01-01T07:01:59.147Z",
   "problems": [
+    {
+      "frontendId": "16",
+      "title": "3Sum Closest",
+      "slug": "3sum-closest",
+      "problemName": "0016-3sum-closest",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum-closest/",
+      "folderPath": "0016-3sum-closest/",
+      "readmePath": "0016-3sum-closest/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0016-3sum-closest.java",
+          "path": "0016-3sum-closest/0016-3sum-closest.java",
+          "sha": "85eca3af3127046f01e587ed1b13b8fba7e9a8d0",
+          "lastSyncedAt": "2027-01-01T07:01:59.147Z"
+        }
+      ]
+    },
     {
       "frontendId": "66",
       "title": "Plus One",
