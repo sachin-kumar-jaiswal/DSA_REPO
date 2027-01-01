@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-01T07:00:47.577Z",
+  "updatedAt": "2027-01-01T07:00:59.019Z",
   "problems": [
     {
       "frontendId": "8",
@@ -84,6 +84,26 @@
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java",
           "sha": "781ab9bcddeee9b5cc938d53dbdc9b010ff81e0e",
           "lastSyncedAt": "2027-01-01T07:00:13.530Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "3894-traffic-signal-color/",
+      "readmePath": "3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3894-traffic-signal-color.cpp",
+          "path": "3894-traffic-signal-color/3894-traffic-signal-color.cpp",
+          "sha": "e19d146f93c9cd29bbc7045fe8d12e8dc4de89af",
+          "lastSyncedAt": "2027-01-01T07:00:59.019Z"
         }
       ]
     }
