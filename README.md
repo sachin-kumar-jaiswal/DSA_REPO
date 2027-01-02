@@ -5,13 +5,13 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 34 | 23 | 10 | 1 |
+| 36 | 25 | 10 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 5 days | 13 |
+| 5 days | 5 days | 14 |
 
 | Date | Problems |
 | --- | ---: |
@@ -27,28 +27,29 @@
 | 2026-12-29 | 2 |
 | 2026-12-30 | 2 |
 | 2026-12-31 | 2 |
-| 2027-01-01 | 6 |
+| 2027-01-01 | 7 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 17 | 50% |
-| String | 10 | 29% |
-| Two Pointers | 8 | 24% |
-| Math | 7 | 21% |
-| Binary Search | 5 | 15% |
-| Hash Table | 5 | 15% |
-| Sorting | 5 | 15% |
-| Sliding Window | 4 | 12% |
-| Binary Tree | 3 | 9% |
-| Linked List | 3 | 9% |
+| Array | 18 | 50% |
+| String | 11 | 31% |
+| Two Pointers | 8 | 22% |
+| Math | 7 | 19% |
+| Hash Table | 6 | 17% |
+| Binary Search | 5 | 14% |
+| Sorting | 5 | 14% |
+| Sliding Window | 4 | 11% |
+| Binary Tree | 3 | 8% |
+| Dynamic Programming | 3 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 17 |
+| [Array](Topics/array/) | 18 |
 | [Binary Search](Topics/binary-search/) | 5 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
@@ -58,10 +59,10 @@
 | [Counting](Topics/counting/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 2 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 5 |
+| [Hash Table](Topics/hash-table/) | 6 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 3 |
@@ -75,7 +76,7 @@
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 5 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 10 |
+| [String](Topics/string/) | 11 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 3 |
 | [Trie](Topics/trie/) | 1 |
