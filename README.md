@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 36 | 25 | 10 | 1 |
+| 37 | 26 | 10 | 1 |
 
 ## Activity
 
@@ -28,17 +28,17 @@
 | 2026-12-30 | 2 |
 | 2026-12-31 | 2 |
 | 2027-01-01 | 7 |
-| 2027-01-02 | 1 |
+| 2027-01-02 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 18 | 50% |
-| String | 11 | 31% |
+| Array | 18 | 49% |
+| String | 11 | 30% |
+| Math | 8 | 22% |
 | Two Pointers | 8 | 22% |
-| Math | 7 | 19% |
-| Hash Table | 6 | 17% |
+| Hash Table | 6 | 16% |
 | Binary Search | 5 | 14% |
 | Sorting | 5 | 14% |
 | Sliding Window | 4 | 11% |
@@ -60,6 +60,7 @@
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
+| [Enumeration](Topics/enumeration/) | 1 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 6 |
@@ -67,7 +68,7 @@
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 3 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
-| [Math](Topics/math/) | 7 |
+| [Math](Topics/math/) | 8 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Ordered Set](Topics/ordered-set/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
